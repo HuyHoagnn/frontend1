@@ -1,0 +1,415 @@
+/* ======================================================
+   RESET & GLOBAL (giữ từ header_footer.css)
+   ====================================================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ======================================================
+   HEADER (giữ nguyên từ header_footer.css)
+   ====================================================== */
+.header {
+    background: #ffffff;
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.logo a {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #007bff;
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+}
+
+.main-nav ul li {
+    margin-left: 20px;
+}
+
+.main-nav ul li a {
+    font-weight: bold;
+    color: #555;
+    transition: color 0.3s;
+}
+
+.main-nav ul li a:hover {
+    color: #007bff;
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+    color: #007bff;
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 1001;
+}
+
+/* ======================================================
+   HERO BANNER (đơn giản hơn cho trang profile)
+   ====================================================== */
+.hero-banner {
+    width: 100%;
+    height: 300px;
+    background: url('https://s3.hcm-1.cloud.cmctelecom.vn/vtv-image/Images/SlideShow/sl_250825_kvthuwebtop-destop-1915-4601.webp') no-repeat center / cover;
+    margin-bottom: 40px;
+}
+
+/* ======================================================
+   TRANG TÀI KHOẢN (Account Page)
+   ====================================================== */
+.account-page {
+    max-width: 1000px;
+    margin: 60px auto 60px;  /* Tăng margin-top lên 100px để chắc chắn không bị đè */
+    padding: 30px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+.account-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.account-header h2 {
+    font-size: 2rem;
+    color: #007bff;
+    margin: 0;
+}
+
+.logout-btn {
+    background: #ff4444;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.logout-btn:hover {
+    background: #cc0000;
+}
+
+.account-section {
+    margin-bottom: 40px;
+}
+
+.account-section h3 {
+    font-size: 1.4rem;
+    color: #1e4fa0;
+    margin-bottom: 15px;
+    padding-left: 10px;
+    border-left: 4px solid #007bff;
+}
+
+.info-item {
+    padding: 12px 0;
+    font-size: 1.05rem;
+    border-bottom: 1px solid #eee;
+}
+
+.info-item strong {
+    color: #555;
+    min-width: 120px;
+    display: inline-block;
+}
+
+/* Bảng lịch sử booking */
+#bookingList table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+#bookingList th,
+#bookingList td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+#bookingList th {
+    background-color: #f8f9fa;
+    color: #333;
+    font-weight: 600;
+}
+
+#bookingList tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.loading,
+.notice {
+    text-align: center;
+    padding: 30px;
+    color: #666;
+    font-style: italic;
+}
+
+/* ======================================================
+   FOOTER – VIETRAVEL STYLE (giữ nguyên từ header_footer.css)
+   ====================================================== */
+.vietravel-footer {
+    background: #f2f5fb;
+    border-top: 3px solid #1e4fa0;
+    font-family: Arial, sans-serif;
+    color: #000;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.vietravel-footer a {
+    color: #000;
+    transition: color 0.3s;
+}
+
+.vietravel-footer a:hover {
+    color: #1e4fa0;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 40px 60px;
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 220px;
+}
+
+.footer-column h4 {
+    font-size: 16px;
+    font-weight: bold;
+    color: #1e4fa0;
+    margin-bottom: 15px;
+}
+
+.column-content {
+    display: flex;
+    gap: 30px;
+}
+
+.column-content ul {
+    list-style: none;
+}
+
+.column-content li {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.mobile-app-column .qr-codes {
+    display: flex;
+    gap: 20px;
+}
+
+.qr-code-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.qr-code-item img {
+    width: 110px;
+}
+
+.vietravel-footer hr {
+    border: none;
+    border-top: 1px solid #cbd5e1;
+    margin: 0 60px;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 35px 60px;
+}
+
+.footer-bottom p,
+.footer-bottom li {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.social-icons {
+    margin: 12px 0;
+}
+
+.social-icons a {
+    font-size: 20px;
+    margin-right: 10px;
+    color: #1e4fa0;
+}
+
+.social-icons a:hover {
+    color: #004aad;
+}
+
+.certification-column img {
+    width: 120px;
+    margin-bottom: 12px;
+}
+
+.payment-methods {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.payment-methods img {
+    width: 55px;
+    background: #ffffff;
+    padding: 4px;
+    border-radius: 4px;
+}
+
+.footer-copyright {
+    text-align: center;
+    padding: 15px 20px 25px;
+    border-top: 1px solid #cbd5e1;
+    font-size: 13px;
+    color: #333;
+}
+
+.footer-copyright p {
+    margin: 4px 0;
+}
+
+/* ======================================================
+   RESPONSIVE
+   ====================================================== */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .main-nav ul {
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #ffffff;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+        z-index: 999;
+    }
+
+    .main-nav ul.active {
+        max-height: 500px;
+    }
+
+    .main-nav ul li {
+        margin: 0;
+        text-align: center;
+        border-bottom: 1px solid #eee;
+    }
+
+    .main-nav ul li a {
+        display: block;
+        padding: 15px;
+    }
+
+    .footer-top,
+    .footer-bottom {
+        padding: 30px 25px;
+    }
+
+    .column-content {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .account-page {
+        margin: 0 15px 40px;
+        padding: 20px;
+    }
+
+    .account-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-banner {
+        height: 180px;
+    }
+
+    .account-header h2 {
+        font-size: 1.6rem;
+    }
+
+    .footer-top,
+    .footer-bottom {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .payment-methods img {
+        width: 48px;
+    }
+
+    .qr-code-item img {
+        width: 100px;
+    }
+}
+
+/* ======================================================
+   SỬA LẠI ACCOUNT PAGE ĐỂ KHÔNG BỊ ĐÈ BỞI TAB NAVIGATION
+   VÀO TRANG PROFILE
+    ====================================================== */
+.account-page {
+
+    max-width: 1000px;
+    margin: 60px auto 60px;  /* Tăng margin-top lên 100px để chắc chắn không bị đè */
+    padding: 30px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}

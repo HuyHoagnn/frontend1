@@ -1,0 +1,79 @@
+/* payment.css - Chỉ giữ phần trang thanh toán */
+
+.payment-container {
+    width: 90%;
+    max-width: 520px;
+    background: white;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+.payment-container h2 {
+    font-size: 26px;
+    margin-bottom: 24px;
+    color: #007bff;
+}
+
+#payment-info {
+    background: #f8fbff;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #e0e7ff;
+    margin-bottom: 28px;
+    text-align: left;
+}
+
+#payment-info p {
+    margin: 10px 0;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+#payment-info h3 {
+    margin: 20px 0 10px;
+    color: #333;
+}
+
+.btn-primary {
+    width: 100%;
+    padding: 16px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.btn-primary:hover {
+    opacity: 0.92;
+    transform: translateY(-1px);
+}
+
+.btn-primary:active {
+    transform: scale(0.98);
+}
+
+@keyframes payLoad {
+    0% { opacity: 0.4; }
+    50% { opacity: 1; }
+    100% { opacity: 0.4; }
+}
+
+.loading {
+    animation: payLoad 1.2s infinite;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .payment-container {
+        margin: 30px auto;
+        padding: 24px 20px;
+    }
+    .payment-container h2 { font-size: 24px; }
+}

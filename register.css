@@ -1,0 +1,82 @@
+/* register.css - Chỉ giữ phần form đăng ký */
+
+.register-container {
+    width: 100%;
+    max-width: 420px;
+    margin: 60px auto;
+    background: #fff;
+    padding: 36px;
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+    text-align: center;
+}
+
+.register-container h2 {
+    margin-bottom: 28px;
+    font-size: 26px;
+    color: #004080;
+}
+
+.register-container label {
+    display: block;
+    text-align: left;
+    margin: 16px 0 6px;
+    font-weight: 600;
+    color: #333;
+}
+
+.register-container input {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    transition: border 0.2s;
+}
+
+.register-container input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+.register-container button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    background: #004080;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.register-container button:hover {
+    background: #0066cc;
+}
+
+.login-link {
+    margin-top: 20px;
+    font-size: 15px;
+}
+
+.login-link a {
+    color: #004080;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .register-container {
+        margin: 40px 16px;
+        padding: 28px 24px;
+    }
+    .register-container h2 { font-size: 24px; }
+}

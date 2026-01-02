@@ -1,0 +1,332 @@
+/* checkout.css - Phiên bản đã loại bỏ trùng lặp với header_footer.css */
+
+:root {
+  --icon-size: 36px;        /* kích thước icon chính (header/shop/signup) */
+  --icon-small: 28px;       /* icon nhỏ hơn (payment, social, v.v.) */
+  --icon-radius: 8px;
+  --primary-red: #e60023;   /* màu chính của nút thanh toán */
+  --accent-blue: #005baa;
+}
+
+/* ===== Quick icons (shop / signup) - chỉ dùng ở checkout ===== */
+.shop {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  text-decoration: none;
+  background-color: #fff;
+  color: #333;
+  width: var(--icon-size);
+  height: var(--icon-size);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: var(--icon-radius);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+  z-index: 1200;
+}
+.shop i { color: black; transform: scaleX(-1); }
+
+.signup a i {
+  position: absolute;
+  top: 12px;
+  right: calc(var(--icon-size) + 20px);
+  color: black;
+  width: var(--icon-size);
+  height: var(--icon-size);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: var(--icon-radius);
+}
+
+/* ===== Booking layout ===== */
+.booking-container {
+  margin: 60px auto 60px;
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Form & summary card */
+.booking-form-section,
+.booking-summary-section {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.booking-form-section {
+  flex: 2;
+  min-width: 320px;
+  max-width: 900px;
+}
+
+.booking-summary-section {
+  flex: 1;
+  min-width: 260px;
+  max-width: 380px;
+}
+
+/* Titles */
+.section-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  border-bottom: 2px solid var(--primary-red);
+  padding-bottom: 6px;
+}
+
+/* Form rows */
+.form-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.form-group {
+  flex: 1 1 180px;
+  min-width: 140px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* Passenger counter (nếu dùng sau này) */
+.passenger-counter {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.counter-control {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  overflow: hidden;
+  width: 120px;
+  margin-top: 8px;
+}
+
+.counter-control button {
+  width: 36px;
+  height: 36px;
+  background-color: #f0f0f0;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.counter-control input {
+  width: 48px;
+  text-align: center;
+  border: none;
+}
+
+/* Summary items */
+.summary-item {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px dashed #ddd;
+  align-items: center;
+}
+
+.summary-item img {
+  width: 100px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.summary-item-info { flex: 1; }
+.summary-item-name { font-weight: 700; margin: 0 0 6px 0; font-size: 14px; }
+
+.summary-line { display: flex; justify-content: space-between; margin-top: 12px; }
+.summary-line.total { font-size: 18px; font-weight: 700; color: var(--primary-red); }
+
+/* Continue button */
+.continue-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: var(--primary-red);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 12px;
+  font-size: 15px;
+  font-weight: 700;
+  display: none;
+}
+.continue-btn.active { display: block; }
+
+/* Step content toggle */
+.step-content { display: none; }
+.step-content.active { display: block; }
+
+/* Extra info box */
+.extra-info {
+  margin-top: 18px;
+  background: #f9f9f9;
+  padding: 16px;
+  border-radius: 8px;
+}
+.extra-info h3 { margin: 0 0 10px; color: var(--accent-blue); }
+.extra-info ul { list-style: none; padding:0; margin:0; }
+.extra-info ul li { margin-bottom:6px; font-size:14px; }
+
+/* Booking progress bar */
+.booking-process-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+.booking-process-bar .step { 
+  display: flex; 
+  flex-direction: column; 
+  align-items: center; 
+  color: #999; 
+  font-size: 13px; 
+  min-width: 72px; 
+}
+.booking-process-bar .step.active { color: var(--primary-red); }
+.booking-process-bar .step .icon { 
+  width: 32px; 
+  height: 32px; 
+  background: #ccc; 
+  color: #fff; 
+  border-radius: 50%; 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+  margin-bottom: 6px; 
+}
+.booking-process-bar .step.active .icon { background: var(--primary-red); }
+.booking-process-bar .separator { 
+  width: 48px; 
+  height: 2px; 
+  background: #e6e6e6; 
+  margin: 0 6px; 
+}
+@media (min-width: 900px) { 
+  .booking-process-bar .separator { width: 100px; margin: 0 10px; } 
+}
+
+/* ===== Payment methods (chỉ phần đặc thù của checkout) ===== */
+.payment-methods {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+  margin: 15px 0;
+}
+
+.payment-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 12px;
+  background: #fff;
+  cursor: pointer;
+  transition: all 0.18s ease;
+  text-align: center;
+  min-height: 100px;
+}
+
+.payment-option .icon-box {
+  width: calc(var(--icon-small) + 12px);
+  height: calc(var(--icon-small) + 12px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f4f7fb;
+  border-radius: 50%;
+  margin-bottom: 8px;
+}
+
+.payment-option img {
+  width: var(--icon-small) !important;
+  height: var(--icon-small) !important;
+  max-width: none;
+  object-fit: contain;
+  display: block;
+}
+
+.payment-option span {
+  font-size: 14px;
+  line-height: 1.4;
+  color: #333;
+}
+
+.payment-option:hover {
+  border-color: var(--accent-blue);
+  background: #f0f7ff;
+}
+.payment-option.active {
+  border-color: var(--accent-blue);
+  background: #e6f0ff;
+}
+
+/* ===== Responsive adjustments (chỉ phần liên quan đến checkout) ===== */
+@media (max-width: 900px) {
+  .booking-container { gap: 18px; }
+  .booking-form-section, .booking-summary-section { padding: 18px; }
+  .summary-item img { width: 90px; height: 64px; }
+}
+
+@media (max-width: 768px) {
+  .booking-container {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .booking-form-section { order: 1; }
+  .booking-summary-section { order: 2; }
+
+  :root { --icon-size: 34px; --icon-small: 26px; }
+  .signup a i { right: calc(var(--icon-size) + 20px); top: 10px; }
+  .shop { right: 10px; top: 10px; }
+}
+
+@media (max-width: 480px) {
+  :root { --icon-size: 32px; --icon-small: 22px; }
+
+  .shop { right: 8px; top: 8px; width: var(--icon-size); height: var(--icon-size); }
+  .signup a i { right: calc(var(--icon-size) + 16px); top: 8px; width: var(--icon-size); height: var(--icon-size); }
+
+  .booking-container { gap: 12px; }
+  .booking-form-section, .booking-summary-section { padding: 12px; }
+
+  .summary-item img { width: 84px; height: 64px; }
+  .form-row { flex-direction: column; }
+  .form-group { min-width: 0; width: 100%; }
+  .payment-methods { grid-template-columns: repeat(2,1fr); gap: 10px; }
+}
+
+/* Accessibility */
+button:focus, input:focus, a:focus {
+  outline: 3px solid rgba(0,123,255,0.12);
+  outline-offset: 2px;
+}
+

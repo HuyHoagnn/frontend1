@@ -1,0 +1,53 @@
+/* confirm.css - Chỉ giữ phần nội dung xác nhận đặt tour */
+
+h2 {
+    text-align: center;
+    margin: 40px 0 20px;
+    font-size: 28px;
+    color: #007bff;
+}
+
+.info-box {
+    padding: 20px;
+    background: #fafafa;
+    border-radius: 12px;
+    margin-bottom: 24px;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.tour-img {
+    width: 100%;
+    height: auto;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 16px;
+}
+
+.btn {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    margin: 30px auto 60px;
+    padding: 14px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background: #005fcc;
+}
+
+/* Responsive nhỏ */
+@media (max-width: 480px) {
+    h2 { font-size: 24px; margin: 30px 0 16px; }
+    .info-box { padding: 16px; }
+    .btn { margin: 20px auto 40px; padding: 12px; }
+}
